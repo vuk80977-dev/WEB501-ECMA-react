@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "email": "truongkhoafpt@gmail.com",
+      "password": "$2a$10$sIGc2AoKx8nGS5m0qBea..Qk1.fPgKfymbWiSB508lGxOHnuYmoVu",
+      "name": "Vũ Anh Trường Khoa",
+      "id": 1
+    },
+    {
+      "email": "checkitout123@gmail.com",
+      "password": "$2a$10$ZWqFDl7DuPKZWcP66iduRuf.4onI6XSzttL.5ySt26WHcyi.9d/82",
+      "name": "DEMO",
+      "id": 2
+    },
+    {
+      "email": "vuk80977@gmail.com",
+      "password": "$2a$10$YZ5APUxbsAb8xLh2RTkLteE3CFkDeY4b5VW0DjrpLOZtK.0umWeb2",
+      "name": "Khoa Admin",
+      "id": 3
+    }
+  ],
+  "tours": [
+    {
+      "name": "Hà Nội - Sapa 3N2D",
+      "destination": "Sapa",
+      "duration": "3 ngày 2 đêm",
+      "price": 2500000,
+      "image": "https://picsum.photos/400/300?random=1",
+      "description": "Khám phá Sapa với những ruộng bậc thang tuyệt đẹp",
+      "available": 15,
+      "category": "Tour quoc te",
+      "date": "2025-12-20",
+      "id": 1
+    },
+    {
+      "name": "Hạ Long - Cát Bà 2N1D",
+      "destination": "Hạ Long",
+      "duration": "2 ngày 1 đêm",
+      "price": 1800000,
+      "image": "https://picsum.photos/400/300?random=2",
+      "description": "Du thuyền vịnh Hạ Long - Kỳ quan thiên nhiên thế giới",
+      "available": 20,
+      "category": "Tour noi dia",
+      "date": "2025-12-25",
+      "id": 2
+    },
+    {
+      "name": "Đà Lạt 4N3D",
+      "destination": "Đà Lạt",
+      "duration": "4 ngày 3 đêm",
+      "price": 3200000,
+      "image": "https://picsum.photos/400/300?random=3",
+      "description": "Thành phố ngàn hoa với khí hậu mát mẻ quanh năm",
+      "available": 10,
+      "category": "Tour quoc te",
+      "date": "2025-12-01",
+      "id": 3
+    },
+    {
+      "name": "HUHU",
+      "destination": "Uc",
+      "duration": "4 ngày 3 đêm",
+      "price": 199999999,
+      "image": "https://jobs.edu.vn/uploads/tinyfiles/uploads/files/anhbaiviet/uc/gioi_thieu_tong_quan_uc/t%E1%BB%95ng%20quan%20n%C6%B0%E1%BB%9Bc%20%C3%BAc.jpg",
+      "description": "very good ",
+      "available": 15,
+      "category": "Tour quoc te",
+      "date": "2025-12-18",
+      "id": 4
+    }
+  ]
+}
