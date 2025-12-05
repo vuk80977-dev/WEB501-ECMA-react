@@ -16,7 +16,7 @@ function LoginPage({ setIsAuth }) {
         password,
       })
 
-      // json-server-auth trả về: { accessToken, user }
+ 
       const { accessToken, user } = res.data
 
       // ✅ Lưu token & user vào localStorage
